@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask Test App</title>
+</head>
+<body>
+    <h1>Flask Free Tier Test App</h1>
+
+    <form method="POST">
+        <label>Enter your name:</label>
+        <input type="text" name="name">
+        <input type="submit" value="Submit">
+    </form>
+
+    {% if name %}
+        <h2>Hello, {{ name }}!</h2>
+    {% endif %}
+
+    <h3>Sample Tasks</h3>
+    <table border="1">
+        <tr>
+            <th>Task</th>
+            <th>Status</th>
+        </tr>
+        {% for task in tasks %}
+        <tr>
+            <td>{{ task.Task }}</td>
+            <td>{{ task.Status }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
